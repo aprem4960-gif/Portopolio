@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes, viewport-fit=cover">
+  <title>PouMods — Rafiqi K. Naz</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="animated-bg"></div>
+
+<div class="loader-wrapper" id="loader">  
+  <div class="loader">  
+    <div class="spinner"></div>  
+
+    <p>! PouMods Official!</p>  
+    <p>Loading your experience...</p>  
+
+  </div>  
+</div>
+
+<div class="custom-cursor" id="cursor"></div>
+<canvas id="particle-canvas"></canvas>
+
+<div class="container">
+  <nav data-aos="fade-down" data-aos-duration="600">
+    <div class="logo">PouMods Official</div>
+    <div class="nav-links">
+      <a href="#">Home</a>
+      <a href="#projects">Projects</a>
+      <a href="#payment">Payment</a>
+      <a href="#music">Music</a>
+      <a href="#contact-section">Contact</a>
+    </div>
+  </nav>
+
+  <section class="hero" data-aos="fade-up">
+    <h1>Rafiqi K. Naz</h1>
+    <p class="tagline">Code. Learn. Earn. Repeat. — Build the future, one line at a time.</p>
+    <div class="hero-cta">
+      <a href="#contact-section" class="btn-primary"><i class="fas fa-paper-plane"></i> Hire Me</a>
+      <a href="#projects" class="btn-outline"><i class="fas fa-code-branch"></i> View Work</a>
+    </div>
+    <div class="social-icons">
+      <a href="#" class="social-btn"><i class="fab fa-whatsapp"></i></a>
+      <a href="#" class="social-btn"><i class="fab fa-telegram-plane"></i></a>
+      <a href="#" class="social-btn"><i class="fab fa-github"></i></a>
+      <a href="#" class="social-btn"><i class="fab fa-instagram"></i></a>
+      <a href="#" class="social-btn"><i class="fab fa-linkedin-in"></i></a>
+    </div>
+  </section>
+
+  <div class="stats-grid" data-aos="fade-up" data-aos-delay="100">
+    <div class="stat-card"><div class="stat-number">28+</div><div class="stat-label">Projects</div></div>
+    <div class="stat-card"><div class="stat-number">14+</div><div class="stat-label">Open Source</div></div>
+    <div class="stat-card"><div class="stat-number">32+</div><div class="stat-label">Happy Clients</div></div>
+  </div>
+
+  <div id="projects">
+    <h2 class="section-title" data-aos="fade-right">What I Have Developed</h2>  
+    <div class="projects-grid">  
+      <div class="project-card" data-aos="flip-left">
+        <div class="project-icon"><i class="fab fa-whatsapp"></i></div>
+        <h3>WhatsApp Bot</h3>
+        <p>Advanced automation using Baileys, message handler, media processing, and interactive command system.</p>
+      </div>  
+      <div class="project-card" data-aos="flip-left" data-aos-delay="100">
+        <div class="project-icon"><i class="fab fa-telegram-plane"></i></div>
+        <h3>Telegram Bot</h3>
+        <p>Custom Telegram bot with automation system, API integration, and scalable command features.</p>
+      </div>  
+      <div class="project-card" data-aos="flip-left" data-aos-delay="200">
+        <div class="project-icon"><i class="fas fa-store"></i></div>
+        <h3>Marketplace Website</h3>
+        <p>Dynamic marketplace platform with product system, order management, and automated workflow.</p>
+      </div>  
+      <div class="project-card" data-aos="flip-left" data-aos-delay="300">
+        <div class="project-icon"><i class="fas fa-robot"></i></div>
+        <h3>AI Platform</h3>
+        <p>AI-based system with real API integration, realtime interaction, and modern frontend experience.</p>
+      </div>  
+      <div class="project-card" data-aos="flip-left" data-aos-delay="400">
+        <div class="project-icon"><i class="fas fa-tools"></i></div>
+        <h3>Automation Tools</h3>
+        <p>Social media downloader (no watermark), auto image uploader to URL, and website source extractor tools.</p>
+      </div>  
+      <div class="project-card" data-aos="flip-left" data-aos-delay="500">
+        <div class="project-icon"><i class="fas fa-shield-alt"></i></div>
+        <h3>Advanced System Analysis</h3>
+        <p>Deep exploration of application behavior, system interaction, edge-case testing, and protocol-level understanding.</p>
+      </div>  
+    </div>  
+  </div>
+
+  <div id="payment" data-aos="fade-up">
+    <h2 class="section-title">💳 Support / Payment</h2>
+    <p style="text-align:center; margin-bottom:1.5rem;">Secure & seamless transaction methods</p>
+    <div class="payment-container">
+      <div class="payment-modern-card">
+        <div class="payment-header">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/QRIS_Logo.svg" class="payment-logo" alt="QRIS Logo">
+          <span class="payment-badge">QRIS</span>
+        </div>
+        <div class="payment-body">
+          <img src="qris.jpg" alt="QRIS" class="qris-img" id="qrisImage">
+        </div>
+        <div class="payment-footer">
+          <button class="btn-glass" id="lihatDetailBtn"><i class="fas fa-eye"></i> Detail</button>
+          <button class="btn-glass" id="downloadQrBtn"><i class="fas fa-download"></i> Download</button>
+        </div>
+      </div>
+      <div class="payment-modern-card">
+        <div class="payment-header">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/7/72/Logo_dana_blue.svg" class="payment-logo" alt="DANA Logo">
+          <span class="payment-badge">DANA</span>
+        </div>
+        <div class="payment-body">
+          <p class="payment-number">085692674402</p>
+          <p class="payment-name">a.n Mxxxxxd R****y I***n K***l Z*****a</p>
+        </div>
+        <div class="payment-footer">
+          <button class="btn-glass" id="copyDanaBtn"><i class="fas fa-copy"></i> Salin</button>
+        </div>
+      </div>
+    </div>
+    <div class="konfirmasi-text" style="text-align:center; margin:1rem 0;">Setelah bayar, konfirmasi via WhatsApp 🙌</div>
+    <div style="text-align:center; margin-bottom:1rem;">
+      <a href="https://wa.me/6285198674436?text=Halo%20saya%20sudah%20membayar" target="_blank" class="btn-glass wa-btn"><i class="fab fa-whatsapp"></i> Konfirmasi</a>
+    </div>
+  </div>
+
+  <div id="music">
+    <h2 class="section-title">🎧 My Playlist</h2>
+    <p style="text-align:center; margin-bottom:1.2rem; opacity:0.7;">🎶</p>
+    <div class="music-wrapper" data-aos="zoom-in">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px; flex-wrap:wrap; gap:8px;">
+        <span style="font-size:0.9rem; opacity:0.7;">Chill • Focus • Daily Mix</span>
+        <a href="https://open.spotify.com/playlist/6TcNuMflUs9UDaf0XAHeMT?si=4VERepazS1Cl8-ji6T3k3w" target="_blank" style="font-size:0.8rem; text-decoration:none; padding:6px 12px; border-radius:20px; background:rgba(168,85,247,0.15); border:1px solid rgba(168,85,247,0.4); color:#fff;">Open in Spotify</a>
+      </div>
+      <iframe src="https://open.spotify.com/embed/playlist/6TcNuMflUs9UDaf0XAHeMT?theme=0" loading="lazy" allow="encrypted-media"></iframe>
+    </div>
+  </div>
+
+  <div id="contact-section" class="modern-contact" data-aos="fade-up">
+    <h2 class="contact-title"><i class="fas fa-comment-dots"></i> Let's Connect</h2>
+    <p class="contact-desc" style="margin-bottom:1.8rem;">Silahkan hubungi saya, jika memerlukan sesuatu.</p>
+    <div class="contact-buttons modern-contact-buttons">
+      <a href="https://wa.me/6285198674436" target="_blank" class="contact-btn wa"><i class="fab fa-whatsapp"></i><span>WhatsApp</span></a>
+      <a href="https://t.me/RazaModsGantengBett" target="_blank" class="contact-btn tg"><i class="fab fa-telegram-plane"></i><span>Telegram</span></a>
+    </div>
+  </div>
+
+  <footer>
+    <div style="display:flex; flex-direction:column; gap:6px;">
+      <div class="logo" style="font-size:1.4rem;">RazaMods</div>
+      <div class="copyright"><i class="far fa-copyright"></i> 2026 RazaModsOfficial</div>
+    </div>
+    <div class="footer-links" style="display:flex; flex-direction:column; gap:6px; text-align:right;">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms & Conditions</a>
+    </div>
+    <div style="width:100%; margin-top:1rem; text-align:center; opacity:0.6; font-size:0.85rem;">
+      Made with <span style="color:#a855f7;">❤</span> By Raza
+    </div>
+  </footer>
+</div>
+
+<div id="modalOverlay" class="modal-overlay">
+  <div class="modal-content">
+    <button class="close-modal" id="closeModalBtn">&times;</button>
+    <img src="qris.jpg" alt="QRIS Full" id="modalQrImage">
+  </div>
+</div>
+<div id="toastMessage" class="toast-notif">✅ Tersalin!</div>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="script.js"></script>
+</body>
+  </html>
